@@ -30,8 +30,8 @@ Liczba płytek jest zależna od wieku. Może ona wynosić od 20 do 88.
 Liczbę płytek, w zależności od wieku, można określić następująco:
 
 * 20, gdy wiek <= 3
-* 24 + 4 * (wiek - 4), gdy 3 < wiek < 20
-* 88, gdy 20 <= wiek 
+* 24 + 2 * (wiek - 4), gdy 3 < wiek < 20
+* 56, gdy 20 <= wiek 
 
 # One Touch Draw
 
@@ -59,5 +59,5 @@ Liczba punktów łączących krawędzie zależna jest od wieku. Może ona wynosi
 
 Liczbę punktów łączących krawędzie, w zależności od wieku, można określić następująco:
 * 4, gdy wiek <= 3
-* wiek + 1, gdy 3 < wiek < 19
-* 20, gdy 19 <= wiek
+* floor((wiek + 5) / 2), gdy 3 < wiek < 19
+* 12, gdy 19 <= wiek
