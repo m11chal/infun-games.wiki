@@ -25,7 +25,7 @@ Mahjong to gra polegająca na usuwaniu par jednakowych płytek z planszy przy cz
 
 ## Konfiguracja poziomu trudności
 
-Liczba płytek jest zależna od wieku. Może ona wynosić od 20 do 88. 
+Liczba płytek jest zależna od wieku. Może ona wynosić od 20 do 56. 
 
 Liczbę płytek, w zależności od wieku, można określić następująco:
 
@@ -55,7 +55,7 @@ Gra w której należy poprowadzić linię rozpoczynając od wybranego punktu tak
 
 ## Konfiguracja poziomu trudności
 
-Liczba punktów łączących krawędzie zależna jest od wieku. Może ona wynosić od 4 do 20. 
+Liczba punktów łączących krawędzie zależna jest od wieku. Może ona wynosić od 4 do 12. 
 
 Liczbę punktów łączących krawędzie, w zależności od wieku, można określić następująco:
 * 4, gdy wiek <= 3
