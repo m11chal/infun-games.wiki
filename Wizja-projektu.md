@@ -25,6 +25,12 @@ Mahjong to gra polegająca na usuwaniu par jednakowych płytek z planszy przy cz
 
 ## Konfiguracja poziomu trudności
 
+Liczba płytek jest zależna od wieku. Może ona wynosić od 20 do 88. 
 
+Liczbę płytek można określić wzorem:
+
+* 20 gdy wiek <= 3
+* 24 + 4 * (wiek - 4) gdy 3 < wiek < 20
+* 88 gdy 20 <= wiek 
 
 # One Touch Draw
