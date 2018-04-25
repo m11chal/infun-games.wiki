@@ -11,6 +11,7 @@ Celem projektu jest stworzenie 2 komponentów webowych - gier: Mahjong oraz gry 
 # Wymagania niefunkcjonalne 
 
 * gra z białym tłem i kolorowymi elementami
+* możliwość gry na smartfonie - responsywność
 * brak zależności w Internecie
 
 # Wizja rozwiązania
