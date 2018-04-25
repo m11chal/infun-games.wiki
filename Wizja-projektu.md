@@ -16,4 +16,8 @@ Celem projektu jest stworzenie 2 komponentów webowych - gier: Mahjong oraz gry 
 
 # Wizja rozwiązania
 
+## Mahjong
+
+## One Touch Draw
+
 # Komponent w systemie
