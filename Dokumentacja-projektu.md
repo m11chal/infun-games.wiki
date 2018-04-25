@@ -1,1 +1,0 @@
-Dokumentacja komponentów dla projektu infun
