@@ -1,6 +1,6 @@
 # Wstęp
 
-Celem projektu jest stworzenie 2 komponentów webowych - gier: Mahjong oraz gry polegającej na narysowaniu ścieżki Eulera ~~(One Touch Draw)~~.
+Celem projektu jest stworzenie 2 komponentów webowych - gier: Mahjong oraz gry polegającej na narysowaniu ścieżki Eulera (One Touch Draw).
 
 # Wymagania funkcjonalne
 
